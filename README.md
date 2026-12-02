@@ -4,9 +4,9 @@ Hearth is an in-progress Expo / React Native prototype for booking home cooks on
 
 ## Current status
 
-The project includes sample cooks and recipes, vegetarian/non-vegetarian and cuisine filtering, booking validation, local storage helpers, and focused domain tests. The visual interface is not implemented yet: running the app currently displays the Expo starter screen.
+Explore sample cooks, cuisine and dietary filters, profiles and recipes. Create a demo booking using an app recipe or your own instructions, then manage it from Bookings. In Cook space, try accepting a request for the sample cook Priya or filling in a cook application.
 
-All profiles, verification flags, ratings, distances, and prices are sample data. There are no real accounts, cook verification, payments, or server-backed bookings. The storage helper is not yet connected to the interface.
+All profiles, verification flags, ratings, distances, and prices are sample data. There are no real accounts, cook verification, payments, or server-backed bookings. Requests, cook availability, and sample applications are stored locally on the device and can be lost when storage is cleared. Do not enter real personal information; local data is not encrypted by the app.
 
 ## Run in VS Code
 
@@ -26,4 +26,6 @@ npm test
 npm run typecheck
 ```
 
-Next implementation work is the customer discovery and booking interface, recipe screens, and cook-side application and request management.
+Requests for cooks other than Priya remain pending unless cancelled; only Priya has a demo cook-side account. Applications are saved as pending and cannot self-verify or be published.
+
+Before a real launch, add authenticated server-backed accounts, admin verification, atomic scheduling, service areas, real ratings, food-safety and allergen safeguards, payments, notifications, and privacy/security review.
